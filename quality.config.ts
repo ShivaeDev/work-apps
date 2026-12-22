@@ -3,6 +3,11 @@ import { defineConfig } from "@shivaedev/quality/config.ts";
 export default defineConfig({
 	exceptions: [
 		{
+			files: ["packages/pr-watch/src/requestFailure.ts"],
+			reason: "This HTTP adapter translates transport statuses into domain errors.",
+			rules: ["boundaries/http-status"],
+		},
+		{
 			files: ["packages/work-board-plugin/src/claude-code.d.ts"],
 			reason: "TypeScript looks up the JSX namespace by that exact name to type the plugin's JSX against Claude Code's elements.",
 			rules: ["biome/lint/style/useNamingConvention"],

@@ -55,7 +55,7 @@
 		"@shivaedev/errors": "catalog:",
 		"@shivaedev/github": "catalog:",
 		"@shivaedev/http": "catalog:",
-		"@shivaedev/pr-watch": "catalog:",
+		"@shivaedev/pr-watch": "workspace:*",
 		"@shivaedev/reconciler": "catalog:",
 		"@shivaedev/server": "catalog:",
 		"@shivaedev/service": "catalog:",

@@ -1,4 +1,12 @@
 {
+	"pr-watch": [
+		{
+			"entries": ["./Watcher.ts", "./GitHub.ts", "./GitHubHttp.ts", "./StateFile.ts"],
+			"fixtures": ["watch.ts.txt"],
+			"omitOptionalPeers": false,
+			"run": ["watch.ts"]
+		}
+	],
 	"work-fleet": [
 		{
 			"entries": [
