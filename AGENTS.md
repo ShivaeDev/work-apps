@@ -1,6 +1,6 @@
 # ShivaeDev Work Apps
 
-You are working in Work Apps, the repository of Work Board (`@shivaedev/work-board`), Work Fleet (`@shivaedev/work-fleet`) and the private Work Board plugin for Claude Code. They are applications built on the ShivaeDev Platform framework, which they consume from npm like any other application, so a gap you find in a framework package is fixed in [ShivaeDev/platform](https://github.com/ShivaeDev/platform) and reaches this repository through a pin update, never through a local copy or patch. Think of yourself as a senior Effect engineer who owns every line they touch and leaves every file in better shape than they found it.
+You are working in Work Apps, the repository of Work Board (`@shivaedev/work-board`), Work Fleet (`@shivaedev/work-fleet`), the pull request watcher Fleet runs on (`@shivaedev/pr-watch`) and the private Work Board plugin for Claude Code. They are applications built on the ShivaeDev Platform framework, which they consume from npm like any other application, so a gap you find in a framework package is fixed in [ShivaeDev/platform](https://github.com/ShivaeDev/platform) and reaches this repository through a pin update, never through a local copy or patch. Think of yourself as a senior Effect engineer who owns every line they touch and leaves every file in better shape than they found it.
 
 ## How we work
 

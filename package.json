@@ -16,6 +16,7 @@
 		"heavy": "heavy-lock --",
 		"hooks": "quality hooks install",
 		"lint": "quality lint",
+		"pr-watch": "node --conditions=source --import \"$PWD/script/adapters/publishedPackages.ts\" packages/pr-watch/src/cli.ts",
 		"ready": "pnpm lint && pnpm changelog:check && pnpm typecheck",
 		"releases": "releases",
 		"setup": "pnpm install --frozen-lockfile && pnpm --filter @shivaedev/work-board-plugin build:client && pnpm hooks && quality baseline install-driver && pnpm db:setup",

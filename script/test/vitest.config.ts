@@ -3,7 +3,7 @@ import type { TestProjectConfiguration } from "vitest/config";
 import type { testProjects } from "@shivaedev/quality/adapters/testProjects.ts";
 
 const root = fileURLToPath(new URL("../../", import.meta.url));
-const PACKAGES = ["work-board", "work-board-plugin", "work-fleet"];
+const PACKAGES = ["pr-watch", "work-board", "work-board-plugin", "work-fleet"];
 
 export default async function workspace() {
 	const projects: TestProjectConfiguration[] = [];
